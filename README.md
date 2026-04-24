@@ -1,4 +1,4 @@
-# OPTHERIS
+
 # **OPTHERIS Bewertungen: Wie man mit Trading Geld verdienen kann** 
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/3a553f28-4b79-4f32-8162-28bad5f63bf1" />
 
